@@ -1,0 +1,13 @@
+/* style.css - sencillo y limpio */
+body { font-family: Arial, sans-serif; background:#f5f5f5; margin:0; padding:20px;}
+.container { max-width:800px; margin:0 auto; background:white; padding:20px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1); }
+h1,h2 { color:#333; }
+form div { margin-bottom:10px; }
+input { width:100%; padding:8px; box-sizing:border-box; border:1px solid #ccc; border-radius:4px; }
+button { padding:10px 14px; border:none; border-radius:6px; cursor:pointer; background:#4CAF50; color:white; }
+button#cancelBtn { background:#888; margin-left:8px; }
+table { width:100%; border-collapse:collapse; margin-top:10px; }
+th,td { padding:8px; text-align:left; border-bottom:1px solid #eee; }
+.actions button { margin-right:6px; padding:6px 8px; border-radius:4px; }
+.actions .edit { background:#1E90FF; color:white; border:none; }
+.actions .delete { background:#FF4C4C; color:white; border:none; }
